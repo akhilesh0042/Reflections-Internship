@@ -1,0 +1,9 @@
+Product ID,Name,Category,Price,Quantity,Reorder Level,Supplier
+1,Wireless Mouse,Electronics,24.99,0,10,Apex Electronics
+2,Mechanical Keyboard,Electronics,79.50,17,8,Apex Electronics
+3,USB-C Multiport Hub,Accessories,34.00,7,10,MyG
+4,Ergonomic Laptop Stand,Office,45.00,13,5,Nordic Office Supplies
+5,JBL Headset,Headphones,2000.00,6,1,Nordic Office Supplies
+6,27-inch IPS Monitor,Electronics,289.00,11,4,Apex Electronics
+8,Laptop Cooling Pad,Accessories,29.50,5,10,MyG
+10,Laptop,Laptop,50000.00,5,2,Nordic Office Supplies

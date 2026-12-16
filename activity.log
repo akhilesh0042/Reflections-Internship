@@ -1,0 +1,147 @@
+[2026-12-12 19:52:09] add_supplier - SUCCESS
+[2026-12-12 19:52:09] add_supplier - SUCCESS
+[2026-12-12 19:52:10] update_supplier - SUCCESS
+[2026-12-12 19:52:10] import_products_from_json - SUCCESS
+[2026-12-12 19:52:10] import_products_from_json - SUCCESS
+[2026-12-12 19:52:10] import_products_from_json - SUCCESS
+[2026-12-12 19:52:10] import_products_from_json - SUCCESS
+[2026-12-12 19:52:10] add_product - SUCCESS
+[2026-12-12 19:52:10] add_product - SUCCESS
+[2026-12-12 19:52:11] update_product - SUCCESS
+[2026-12-12 19:52:12] delete_supplier - SUCCESS
+[2026-12-12 19:52:12] delete_product - SUCCESS
+[2026-12-12 19:52:12] add_customer - SUCCESS
+[2026-12-12 19:52:12] add_customer - SUCCESS
+[2026-12-12 19:52:12] add_customer - SUCCESS
+[2026-12-12 19:52:12] update_customer - SUCCESS
+[2026-12-12 19:52:12] delete_customer - SUCCESS
+[2026-12-12 19:52:13] update_stock - SUCCESS
+[2026-12-12 19:52:13] update_stock - SUCCESS
+[2026-12-12 19:52:13] update_stock - FAILED (InsufficientStockError: Cannot remove 9999 units from 'Wireless Mouse'. Only 35 units in stock.)
+[2026-12-12 19:52:13] create_order - SUCCESS
+[2026-12-12 19:52:14] create_order - SUCCESS
+[2026-12-12 19:52:14] create_order - FAILED (InsufficientStockError: Insufficient stock for 'Noise-Canceling Headset' (ID 5): requested 999, available 6.)
+[2026-12-12 19:52:14] generate_inventory_report - SUCCESS
+[2026-12-12 19:52:14] generate_sales_report - SUCCESS
+[2026-12-12 19:52:15] export_products_to_json - SUCCESS
+[2026-12-12 19:52:30] add_supplier - SUCCESS
+[2026-12-12 19:52:30] add_supplier - SUCCESS
+[2026-12-12 19:52:30] update_supplier - SUCCESS
+[2026-12-12 19:52:30] import_products_from_json - SUCCESS
+[2026-12-12 19:52:31] import_products_from_json - SUCCESS
+[2026-12-12 19:52:31] import_products_from_json - SUCCESS
+[2026-12-12 19:52:31] import_products_from_json - SUCCESS
+[2026-12-12 19:52:31] add_product - SUCCESS
+[2026-12-12 19:52:31] add_product - SUCCESS
+[2026-12-12 19:52:32] update_product - SUCCESS
+[2026-12-12 19:52:32] delete_supplier - SUCCESS
+[2026-12-12 19:52:33] delete_product - SUCCESS
+[2026-12-12 19:52:33] add_customer - SUCCESS
+[2026-12-12 19:52:33] add_customer - SUCCESS
+[2026-12-12 19:52:33] add_customer - SUCCESS
+[2026-12-12 19:52:33] update_customer - SUCCESS
+[2026-12-12 19:52:34] delete_customer - SUCCESS
+[2026-12-12 19:52:34] update_stock - SUCCESS
+[2026-12-12 19:52:34] update_stock - SUCCESS
+[2026-12-12 19:52:34] update_stock - FAILED (InsufficientStockError: Cannot remove 9999 units from 'Wireless Mouse'. Only 33 units in stock.)
+[2026-12-12 19:52:35] create_order - SUCCESS
+[2026-12-12 19:52:35] create_order - SUCCESS
+[2026-12-12 19:52:35] create_order - FAILED (InsufficientStockError: Insufficient stock for 'Noise-Canceling Headset' (ID 5): requested 999, available 6.)
+[2026-12-12 19:52:36] generate_inventory_report - SUCCESS
+[2026-12-12 19:52:36] generate_sales_report - SUCCESS
+[2026-12-12 19:52:36] export_products_to_json - SUCCESS
+[2026-12-12 19:52:46] add_supplier - SUCCESS
+[2026-12-12 19:52:46] add_supplier - SUCCESS
+[2026-12-12 19:52:47] update_supplier - SUCCESS
+[2026-12-12 19:52:47] import_products_from_json - SUCCESS
+[2026-12-12 19:52:47] import_products_from_json - SUCCESS
+[2026-12-12 19:52:47] import_products_from_json - SUCCESS
+[2026-12-12 19:52:47] import_products_from_json - SUCCESS
+[2026-12-12 19:52:47] add_product - SUCCESS
+[2026-12-12 19:52:47] add_product - SUCCESS
+[2026-12-12 19:52:48] update_product - SUCCESS
+[2026-12-12 19:52:49] delete_supplier - SUCCESS
+[2026-12-12 19:52:49] delete_product - SUCCESS
+[2026-12-12 19:52:49] add_customer - SUCCESS
+[2026-12-12 19:52:49] add_customer - SUCCESS
+[2026-12-12 19:52:49] add_customer - SUCCESS
+[2026-12-12 19:52:50] update_customer - SUCCESS
+[2026-12-12 19:52:50] delete_customer - SUCCESS
+[2026-12-12 19:52:50] update_stock - SUCCESS
+[2026-12-12 19:52:50] update_stock - SUCCESS
+[2026-12-12 19:52:50] update_stock - FAILED (InsufficientStockError: Cannot remove 9999 units from 'Wireless Mouse'. Only 35 units in stock.)
+[2026-12-12 19:52:51] create_order - SUCCESS
+[2026-12-12 19:52:51] create_order - SUCCESS
+[2026-12-12 19:52:51] create_order - FAILED (InsufficientStockError: Insufficient stock for 'Noise-Canceling Headset' (ID 5): requested 999, available 6.)
+[2026-12-12 19:52:52] generate_inventory_report - SUCCESS
+[2026-12-12 19:52:52] generate_sales_report - SUCCESS
+[2026-12-12 19:52:52] export_products_to_json - SUCCESS
+[2026-12-12 19:59:21] add_supplier - SUCCESS
+[2026-12-12 19:59:21] add_supplier - SUCCESS
+[2026-12-12 19:59:21] add_supplier - SUCCESS
+[2026-12-12 19:59:21] import_products_from_json - SUCCESS
+[2026-12-12 19:59:21] update_product - SUCCESS
+[2026-12-12 19:59:21] update_product - SUCCESS
+[2026-12-12 19:59:21] update_product - SUCCESS
+[2026-12-12 19:59:22] update_product - SUCCESS
+[2026-12-12 19:59:22] update_product - SUCCESS
+[2026-12-12 19:59:22] add_product - SUCCESS
+[2026-12-12 19:59:22] add_product - SUCCESS
+[2026-12-12 19:59:22] add_product - SUCCESS
+[2026-12-12 19:59:22] update_stock - SUCCESS
+[2026-12-12 19:59:22] add_customer - SUCCESS
+[2026-12-12 19:59:23] add_customer - SUCCESS
+[2026-12-12 19:59:23] add_customer - SUCCESS
+[2026-12-12 19:59:23] add_customer - SUCCESS
+[2026-12-12 19:59:23] create_order - SUCCESS
+[2026-12-12 19:59:23] create_order - SUCCESS
+[2026-12-12 19:59:23] create_order - SUCCESS
+[2026-12-12 19:59:23] generate_inventory_report - SUCCESS
+[2026-12-12 19:59:24] generate_sales_report - SUCCESS
+[2026-12-15 12:47:32] add_product - SUCCESS
+[2026-12-15 12:47:32] update_product - SUCCESS
+[2026-12-15 12:47:32] delete_product - SUCCESS
+[2026-12-15 12:47:33] add_supplier - SUCCESS
+[2026-12-15 12:47:33] update_supplier - SUCCESS
+[2026-12-15 12:47:33] delete_supplier - SUCCESS
+[2026-12-15 12:47:34] add_customer - SUCCESS
+[2026-12-15 12:47:34] update_customer - SUCCESS
+[2026-12-15 12:47:34] delete_customer - SUCCESS
+[2026-12-15 12:47:34] update_stock - SUCCESS
+[2026-12-15 12:47:34] update_stock - SUCCESS
+[2026-12-15 12:47:34] update_stock - FAILED (InsufficientStockError: Cannot remove 9999 from 'Wireless Mouse'. Only 38 in stock.)
+[2026-12-15 12:47:35] create_order - FAILED (InsufficientStockError: Insufficient stock for 'Noise-Canceling Headset' (ID 5): need 999, have 5.)
+[2026-12-15 12:47:35] generate_inventory_report - SUCCESS
+[2026-12-15 12:47:36] generate_sales_report - SUCCESS
+[2026-12-15 12:47:36] import_products_from_json - SUCCESS
+[2026-12-15 12:47:36] import_products_from_json - SUCCESS
+[2026-12-15 15:49:02] generate_inventory_report - SUCCESS
+[2026-12-15 15:49:14] generate_sales_report - SUCCESS
+[2026-12-15 15:53:45] export_products_to_json - SUCCESS
+[2026-12-15 15:54:31] create_order - SUCCESS
+[2026-12-15 15:58:44] add_customer - SUCCESS
+[2026-12-15 15:58:45] delete_customer - FAILED (RecordNotFoundError: Customer ID 5 not found.)
+[2026-12-15 15:58:45] create_order - SUCCESS
+[2026-12-15 15:58:45] create_order - FAILED (InsufficientStockError: Insufficient stock for 'Noise-Canceling Headset' (ID 5): need 999, have 5.)
+[2026-12-15 15:58:46] generate_sales_report - SUCCESS
+[2026-12-15 15:59:35] update_customer - SUCCESS
+[2026-12-15 15:59:35] delete_customer - SUCCESS
+[2026-12-16 11:04:13] add_product - SUCCESS
+[2026-12-16 11:05:11] delete_product - FAILED (RestrictViolation: update or delete on table "products" violates RESTRICT setting of foreign key constraint "order_items_product_id_fkey" on table "order_items"
+DETAIL:  Key (product_id)=(1) is referenced from table "order_items".
+)
+[2026-12-16 11:06:35] update_product - SUCCESS
+[2026-12-16 11:07:09] delete_product - SUCCESS
+[2026-12-16 11:09:07] add_supplier - SUCCESS
+[2026-12-16 11:10:22] update_supplier - SUCCESS
+[2026-12-16 11:11:18] delete_supplier - SUCCESS
+[2026-12-16 11:12:45] add_customer - SUCCESS
+[2026-12-16 11:13:28] update_customer - SUCCESS
+[2026-12-16 11:13:49] delete_customer - SUCCESS
+[2026-12-16 11:15:01] update_stock - SUCCESS
+[2026-12-16 11:15:26] update_stock - SUCCESS
+[2026-12-16 11:17:12] create_order - SUCCESS
+[2026-12-16 11:20:42] generate_inventory_report - SUCCESS
+[2026-12-16 11:21:17] generate_sales_report - SUCCESS
+[2026-12-16 11:22:17] export_products_to_json - SUCCESS
+[2026-12-16 11:22:44] import_products_from_json - SUCCESS

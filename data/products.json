@@ -1,0 +1,74 @@
+[
+  {
+    "product_id": 1,
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 24.99,
+    "quantity": 0,
+    "reorder_level": 10,
+    "supplier_id": 1
+  },
+  {
+    "product_id": 2,
+    "name": "Mechanical Keyboard",
+    "category": "Electronics",
+    "price": 79.5,
+    "quantity": 17,
+    "reorder_level": 8,
+    "supplier_id": 1
+  },
+  {
+    "product_id": 3,
+    "name": "USB-C Multiport Hub",
+    "category": "Accessories",
+    "price": 34.0,
+    "quantity": 7,
+    "reorder_level": 10,
+    "supplier_id": 3
+  },
+  {
+    "product_id": 4,
+    "name": "Ergonomic Laptop Stand",
+    "category": "Office",
+    "price": 45.0,
+    "quantity": 13,
+    "reorder_level": 5,
+    "supplier_id": 2
+  },
+  {
+    "product_id": 5,
+    "name": "JBL Headset",
+    "category": "Headphones",
+    "price": 2000.0,
+    "quantity": 6,
+    "reorder_level": 1,
+    "supplier_id": 2
+  },
+  {
+    "product_id": 6,
+    "name": "27-inch IPS Monitor",
+    "category": "Electronics",
+    "price": 289.0,
+    "quantity": 11,
+    "reorder_level": 4,
+    "supplier_id": 1
+  },
+  {
+    "product_id": 8,
+    "name": "Laptop Cooling Pad",
+    "category": "Accessories",
+    "price": 29.5,
+    "quantity": 5,
+    "reorder_level": 10,
+    "supplier_id": 3
+  },
+  {
+    "product_id": 10,
+    "name": "Laptop",
+    "category": "Laptop",
+    "price": 50000.0,
+    "quantity": 5,
+    "reorder_level": 2,
+    "supplier_id": 2
+  }
+]
